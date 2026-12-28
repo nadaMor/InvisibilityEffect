@@ -1,4 +1,4 @@
-# Invisibility Cloak
+# Invisibility Effect Project
 
 A real-time webcam application that creates an invisibility effect for red objects. The application uses OpenCV to detect red pixels, captures an empty-room background, and replaces detected areas with the matching background image.
 
